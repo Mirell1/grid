@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+body{
+    background-color: rgb(252, 252, 252);
+}
+
+.casa{
+    display: grid;
+    height: 100vh;  
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+    "lavanderia varanda varanda quarto"
+    "cozinha sala sala quarto"
+    "cozinha sala sala escritorio"
+    "entrada sala sala escritorio"
+    "entrada sala sala escritorio"
+    ;
+}
+
+.sala{
+    display: grid;
+    align-items: end;
+    justify-content: flex-start;
+}
+
+.banheiro{
+    background-color: rgb(199, 255, 255);
+    height: 40%;
+    width:200px;
+}
+
+.lavanderia{
+    grid-area: lavanderia;
+    background-color: aqua;
+}
+
+.varanda{
+    grid-area: varanda;
+    background-color: aquamarine;
+}
+
+.quarto{
+    grid-area: quarto;
+    background-color: blue;
+}
+
+.cozinha{
+    grid-area: cozinha;
+    background-color: blueviolet;
+}
+
+.sala{
+    grid-area: sala;
+    background-color: cornflowerblue;
+}
+
+.entrada{
+    grid-area: entrada;
+    background-color: blue;
+}
+
+.escritorio{
+    grid-area: escritorio;
+    background-color: aquamarine;
+}
+
